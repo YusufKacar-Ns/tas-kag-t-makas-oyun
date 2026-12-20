@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.paketler/
+kurulum/
+kayit.json
+kayit.tmp
+.ruff_cache/
+*.whl
